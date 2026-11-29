@@ -35,8 +35,8 @@ export default {
 <h2>A computed example: when the lower rate is the worse deal</h2>
 <p>Imagine Meera needs $20,000 for a used car and a repair buffer. She has two 60-month offers. Loan B looks friendlier in the advertisement, but its fee is withheld before the money reaches her:</p>
 <div class="example-block"><div class="ex-head">Loan A: 6.4% with no fees, versus Loan B: 5.9% with an $800 origination fee</div><div class="ex-body">
-<p><strong>Loan A</strong>: payment on $20,000 at 6.4% for 60 months is <strong>$390.39</strong>. Total repaid: $23,423.21. No fees, so APR = 6.4%.</p>
-<p><strong>Loan B</strong>: payment on $20,000 at 5.9% is <strong>$385.73</strong>, about $4.66 less per month. But the $800 fee means you only received $19,200. Total cost: $23,143.60 in payments + $800 = <strong>$23,943.60</strong>, a full <strong>$520.39 more than Loan A</strong>.</p>
+<p><strong>Loan A</strong>: payment on $20,000 at 6.4% for 60 months is <strong>$390.39</strong>. Total repaid: $23,423.21. With no fees and the same monthly rate convention, the modeled APR is 6.4%.</p>
+<p><strong>Loan B</strong>: payment on $20,000 at 5.9% is <strong>$385.73</strong>, about $4.66 less per month. The $800 withheld fee reduces proceeds to $19,200. Scheduled repayments total $23,143.60, so the modeled borrowing cost above net proceeds is <strong>$3,943.60</strong>, or <strong>$520.39 more than Loan A</strong>.</p>
 <p>Loan B's modeled APR is the rate at which 60 payments of $385.73 have a present value of $19,200. Solving gives <strong>7.61%</strong>. In this equal-amount, equal-term example, Loan A has the lower modeled APR and lower total cost despite the higher note rate.</p>
 </div></div>
 <div class="table-scroll"><table>
@@ -45,17 +45,18 @@ export default {
 <tr><td>Interest rate</td><td>6.4%</td><td><strong>5.9%</strong> (lower)</td></tr>
 <tr><td>Fees</td><td>$0</td><td>$800</td></tr>
 <tr><td>Monthly payment</td><td>$390.39</td><td><strong>$385.73</strong> (lower)</td></tr>
-<tr><td>Total cost (payments + fees)</td><td><strong>$23,423.21</strong> (lower)</td><td>$23,943.60</td></tr>
+<tr><td>Borrowing cost (repayments minus net proceeds)</td><td><strong>$3,423.21</strong> (lower)</td><td>$3,943.60</td></tr>
 <tr><td>APR</td><td><strong>6.4%</strong> (lower)</td><td>7.61%</td></tr>
 </tbody>
 </table></div>
-<p>Loan B has the lower note rate and payment but the higher modeled APR and total cost. Its $4.66 monthly payment difference would take about <strong>172 months</strong> to offset the $800 fee, longer than the 60-month term. Fee divided by monthly payment difference is a simple break-even approximation; the <a href="/loan-comparison-calculator/">Loan Comparison Calculator</a> also compares full cash flows.</p>
+<p>Loan B's lower monthly payment saves $279.61 over all 60 scheduled payments, using unrounded amounts. That leaves $520.39 of the $800 fee uncompensated at maturity. There are no scheduled payments after month 60, so extending the monthly savings past that point would imply a break-even that the offers never reach. The <a href="/loan-comparison-calculator/">Loan Comparison Calculator</a> also compares full cash flows.</p>
 
 <h2>Where APR misleads</h2>
 <p>This page's closed-end APR model assumes the scheduled payments run for the full term. A different payoff date changes the cash-flow comparison and can reverse the ranking.</p>
 <p><strong>Short holding periods.</strong> An upfront fee is paid once, while the disclosed APR generally reflects the contractual cash-flow assumptions. In this example, repaying after 24 months (remaining balance $12,698.13) produces a modeled annualized cost of <strong>8.52%</strong>, above the 7.61% full-term figure. The CFPB explains that <a href="https://www.consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/" rel="noopener">mortgage points exchange upfront cost for a rate change</a>; whether the fee is recovered depends on the actual holding period and quoted terms.</p>
 
 <h2>Comparing across terms, and the mortgage case</h2>
+<p><strong>Reproduce the 24-month comparison.</strong> For each offer, add the first 24 scheduled payments to the remaining principal immediately after payment 24, then subtract the net proceeds received. Loan A leaves a balance of $12,756.28 and costs $2,125.56 over that period. Loan B leaves a lower balance of $12,698.13 but costs $2,755.58 because the borrower received $800 less at the start. In this model, Loan B costs $630.01 more at month 24, using unrounded cash flows. Neither offer includes a payoff penalty or accrued interest after payment 24.</p>
 <p>APR is an annualized <em>rate</em>, not a total. A 36-month and a 72-month loan can have the same APR but different payments and total interest because the borrowing periods differ. APR is most directly comparable when amount, term, fee treatment and calculation rules align; otherwise show payment and total cash flows alongside it.</p>
 <p>Mortgage disclosures can contain origination charges, points and other closing costs, so the itemized figures matter alongside the APR. Adjustable-rate mortgage disclosures can also depend on contractual assumptions about future resets. The <a href="/mortgage-calculator/">Mortgage Calculator</a> shows a fixed-rate payment scenario but does not reproduce a regulated APR disclosure.</p>
 <div class="callout warn"><span class="c-title">A 0% headline is not free money</span>

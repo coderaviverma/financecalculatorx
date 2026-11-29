@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { loadCalc, F, n, metric, scnRaw } from "./harness.mjs";
+import loanPage from "../src/data/calculators/loan-calculator.mjs";
 
 const close = (a, b, tol = 0.02) => assert.ok(Math.abs(a - b) <= tol, `expected ${a} ≈ ${b} (±${tol})`);
 
@@ -24,6 +25,15 @@ test("loan-calculator: defaults, zero rate, extra payment, invalid", () => {
   assert.ok(r.chart && r.table && r.explain);
   assert.equal(r.table.views.length, 2);
   assert.equal(r.table.views.find((v) => v.id === "monthly").rows.length, 60);
+
+  const longer = cfg.compute({ ...defaults(cfg), term: 96 }, F);
+  const longerInterest = scnRaw(longer, "total interest");
+  close(longerInterest, 6657.03, 0.01);
+  close(n(r.primary.value) - n(longer.primary.value), 123.08, 0.01);
+  const interestCopy = new Intl.NumberFormat("en-US", {
+    style: "currency", currency: "USD"
+  }).format(longerInterest);
+  assert.ok(loanPage.sections.factorsHtml.includes(`${interestCopy} over 8 years`));
 
   const zero = cfg.compute({ ...defaults(cfg), rate: 0 }, F);
   close(n(zero.primary.value), 333.33, 0.01);

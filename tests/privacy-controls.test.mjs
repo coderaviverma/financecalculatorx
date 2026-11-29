@@ -277,6 +277,8 @@ test("loan APR wording stays tied to this model's conventions", async () => {
   assert.match(answer, /this calculator's fixed-rate, monthly-payment model/);
   assert.match(answer, /not a universal rule across products or jurisdictions/);
   assert.match(answer, /cash-flow timing and rate convention/);
+  assert.match(loan.sections.howToHtml, /applicable rules include an origination fee/);
+  assert.doesNotMatch(loan.sections.howToHtml, /the true cost \(APR\) is higher/);
   assert.match(calculator, /A disclosed APR can differ because of fees, timing or local calculation rules/);
   assert.doesNotMatch(calculator, /If there are no fees, this equals the APR/);
 });
