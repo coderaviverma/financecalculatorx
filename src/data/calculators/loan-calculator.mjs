@@ -9,8 +9,8 @@ export default {
   tagline:
     "Check a fixed-rate loan's monthly payment and total interest, then see how extra payments change the schedule.",
   cardDescription: "Monthly payment, interest and amortization for a fixed-rate equal-payment loan.",
-  lastReviewed: "2026-08-30",
-  version: "1.0",
+  lastReviewed: "2026-11-29",
+  version: "1.1",
   popular: true,
   featured: true,
   aliases: ["borrow", "installment loan", "monthly payment"],
@@ -81,7 +81,7 @@ export default {
     },
     {
       q: "Is the interest rate here the same as APR?",
-      aHtml: `<p>Only when the loan has no fees. The nominal rate determines the payment; APR (annual percentage rate) also folds in mandatory fees to express the true yearly cost. If you're comparing two offers with different fees, use the <a href="/loan-comparison-calculator/">Loan Comparison Calculator</a>, which accounts for fees directly.</p>`,
+      aHtml: `<p>They can match in this calculator's fixed-rate, monthly-payment model when the APR calculation includes no qualifying fees and uses the same cash-flow timing and rate convention. That is not a universal rule across products or jurisdictions. The nominal rate determines this model's payment; a disclosed APR may also include qualifying fees or follow prescribed timing and rounding rules. For two offers with different fees, use the <a href="/loan-comparison-calculator/">Loan Comparison Calculator</a> and compare its assumptions with each provider's disclosure.</p>`,
     },
     {
       q: "How do extra payments interact with the required payment?",

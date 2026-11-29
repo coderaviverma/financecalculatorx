@@ -3,7 +3,7 @@ FCX.define({
   slug: "loan-calculator",
   inputs: [
     { id: "amount", label: "Loan amount", type: "currency", default: 20000, min: 50, max: 100000000 },
-    { id: "rate", label: "Annual interest rate", type: "percent", default: 7.5, min: 0, max: 40, slider: { min: 0, max: 20, step: 0.05 }, tip: "The yearly rate your lender quotes. If there are no fees, this equals the APR." },
+    { id: "rate", label: "Annual interest rate", type: "percent", default: 7.5, min: 0, max: 40, slider: { min: 0, max: 20, step: 0.05 }, tip: "The nominal annual rate used by this monthly-payment model. A disclosed APR can differ because of fees, timing or local calculation rules." },
     { id: "term", label: "Loan term", type: "term", default: 60, min: 3, max: 600 },
     { id: "extra", label: "Extra monthly payment", type: "currency", default: 0, min: 0, max: 10000000, optional: true, hint: "Optional — paid on top of the required payment, straight to principal." },
   ],

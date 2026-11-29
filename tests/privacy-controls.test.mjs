@@ -269,3 +269,14 @@ test("future AdSense disclosures contain Google's required concepts", () => {
   assert.match(privacy, /https:\/\/adssettings\.google\.com/);
   assert.match(privacy, /https:\/\/policies\.google\.com\/technologies\/partner-sites/);
 });
+
+test("loan APR wording stays tied to this model's conventions", async () => {
+  const { default: loan } = await import("../src/data/calculators/loan-calculator.mjs");
+  const answer = loan.faq.find((item) => item.q === "Is the interest rate here the same as APR?")?.aHtml || "";
+  const calculator = source("src/assets/js/calc/loan-calculator.js");
+  assert.match(answer, /this calculator's fixed-rate, monthly-payment model/);
+  assert.match(answer, /not a universal rule across products or jurisdictions/);
+  assert.match(answer, /cash-flow timing and rate convention/);
+  assert.match(calculator, /A disclosed APR can differ because of fees, timing or local calculation rules/);
+  assert.doesNotMatch(calculator, /If there are no fees, this equals the APR/);
+});
