@@ -280,3 +280,15 @@ test("loan APR wording stays tied to this model's conventions", async () => {
   assert.match(calculator, /A disclosed APR can differ because of fees, timing or local calculation rules/);
   assert.doesNotMatch(calculator, /If there are no fees, this equals the APR/);
 });
+
+test("APR guide scopes fee and term claims to applicable rules and its model", async () => {
+  const { default: guide } = await import("../src/data/guides/apr-vs-interest-rate.mjs");
+  const text = `${guide.metaDescription} ${guide.bodyHtml}`;
+
+  assert.match(text, /APR can reflect qualifying fees/);
+  assert.match(text, /closed-end APR model assumes the scheduled payments run for the full term/);
+  assert.match(text, /applicable disclosure rules treat those fees as finance charges/);
+  assert.doesNotMatch(text, /APR folds in mandatory fees/);
+  assert.doesNotMatch(text, /mandatory fees have a positive APR by definition/);
+  assert.doesNotMatch(text, /APR is calibrated to one scenario/);
+});

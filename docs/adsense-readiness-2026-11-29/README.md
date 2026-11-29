@@ -24,7 +24,8 @@ Release identifiers:
 | Currency selector accessible name | Lighthouse label-in-name failure | Accessible name now includes the visible currency code and updates with it |
 | `% / yr` suffix contrast | Lighthouse measured the old suffix below the normal-text AA target | Field affixes use the stronger secondary text color |
 | Loan rate versus APR wording | The FAQ and input tooltip could be read as a universal equivalence | Both now scope the statement to this fixed-rate monthly model and explain that fees, timing, conventions and jurisdiction can produce a different disclosed APR |
-| Verification evidence was stale | Public methodology dated the complete run to July 2026 | Methodology now records the 29 November run and its actual 52/71/430 counts |
+| Verification evidence was stale | Public methodology dated the complete run to July 2026 | Methodology now records the 29 November run and its actual 52/72/430 counts |
+| APR guide used two absolute statements | The guide treated all mandatory fees as producing a positive APR and described one holding-period scenario as universal | The copy now refers to qualifying finance charges under applicable rules and scopes the term assumption to the page's closed-end model |
 
 No mass content expansion, URL changes, calculator consolidation, invented
 reviewer credentials, CMP claim or ad activation was made. Ad serving remains
@@ -33,7 +34,7 @@ fail-closed.
 ## Verification evidence
 
 - `node build.mjs --strict`: 60 pages generated; version `33280863fe`.
-- `node --test tests/*.test.mjs`: 71 passed, 0 failed, including 52 published
+- `node --test tests/*.test.mjs`: 72 passed, 0 failed, including 52 published
   calculation checks across all 30 calculators.
 - `node scripts/audit-calculators.mjs`: 430 boundary cases, 403 finite results,
   27 intentional invalid-input rejections, 0 failures.
@@ -61,3 +62,25 @@ No Google-certified CMP is currently integrated, and ads are intentionally
 disabled. A certified CMP and separate placement review are required before ads
 are served to covered EEA/UK/Switzerland traffic. Approval is Google's decision
 and is not implied by this release.
+
+## Independent AI review reconciliation
+
+- ChatGPT changed its assessment from conditionally ready to **ready for owner
+  submission**, subject to the tested version being live and account-only
+  checks. It reported no remaining code or content blocker.
+- Claude classified the site **conditionally ready**. Its one reproducible
+  content concern was the APR guide's two absolute statements; those statements
+  and the related metadata are corrected in this release and pinned by a test.
+  Claude also reported an older cached methodology response, but a direct
+  cache-busted and `Cache-Control: no-cache` production request returned the
+  November page with the current counts, `max-age=0, must-revalidate`, and no
+  stale `Age` header. That observation was a reviewer-fetch cache, not a live
+  site defect.
+- Gemini classified the site **conditionally ready** only because its direct
+  fetcher was blocked and it could not independently verify the supplied live
+  checks. It reproduced no HTTP, content, or rendered-site defect. The missing
+  evidence it named (`ads.txt`, crawler files, 404 behavior, mobile fixes and
+  live release markers) was verified directly before and after deployment.
+
+AI reviews were treated as leads rather than authority: only findings reproduced
+against the repository or cache-busted production responses were changed.

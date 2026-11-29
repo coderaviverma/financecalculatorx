@@ -3,11 +3,11 @@ export default {
   title: "APR vs Interest Rate: What's the Difference?",
   metaTitle: "APR vs Interest Rate — What the Difference Costs You",
   metaDescription:
-    "The interest rate sets your payment; APR folds in mandatory fees. A worked example where the lower-rate loan is the more expensive one, computed step by step.",
+    "The interest rate sets your payment; APR can reflect qualifying fees. A worked example where the lower-rate loan is the more expensive one, computed step by step.",
   description:
     "Learn what the interest rate and APR each measure, how fees create a gap between them, and when total cost is the better comparison.",
   cardDescription: "What APR includes that the interest rate doesn't, and a computed case where the lower rate loses.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   published: "2026-07-12",
   categories: ["loans", "mortgage"],
   aliases: [],
@@ -52,14 +52,14 @@ export default {
 <p>Loan B has the lower note rate and payment but the higher modeled APR and total cost. Its $4.66 monthly payment difference would take about <strong>172 months</strong> to offset the $800 fee, longer than the 60-month term. Fee divided by monthly payment difference is a simple break-even approximation; the <a href="/loan-comparison-calculator/">Loan Comparison Calculator</a> also compares full cash flows.</p>
 
 <h2>Where APR misleads</h2>
-<p>APR is calibrated to one scenario: you keep the loan for its full term. Break that assumption and the ranking can flip back.</p>
+<p>This page's closed-end APR model assumes the scheduled payments run for the full term. A different payoff date changes the cash-flow comparison and can reverse the ranking.</p>
 <p><strong>Short holding periods.</strong> An upfront fee is paid once, while the disclosed APR generally reflects the contractual cash-flow assumptions. In this example, repaying after 24 months (remaining balance $12,698.13) produces a modeled annualized cost of <strong>8.52%</strong>, above the 7.61% full-term figure. The CFPB explains that <a href="https://www.consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/" rel="noopener">mortgage points exchange upfront cost for a rate change</a>; whether the fee is recovered depends on the actual holding period and quoted terms.</p>
 
 <h2>Comparing across terms, and the mortgage case</h2>
 <p>APR is an annualized <em>rate</em>, not a total. A 36-month and a 72-month loan can have the same APR but different payments and total interest because the borrowing periods differ. APR is most directly comparable when amount, term, fee treatment and calculation rules align; otherwise show payment and total cash flows alongside it.</p>
 <p>Mortgage disclosures can contain origination charges, points and other closing costs, so the itemized figures matter alongside the APR. Adjustable-rate mortgage disclosures can also depend on contractual assumptions about future resets. The <a href="/mortgage-calculator/">Mortgage Calculator</a> shows a fixed-rate payment scenario but does not reproduce a regulated APR disclosure.</p>
 <div class="callout warn"><span class="c-title">A 0% headline is not free money</span>
-<p>Promotional rates with mandatory fees have a positive APR by definition. And a "0% for 12 months" card or loan that jumps afterward needs to be evaluated over your realistic payoff horizon, not the promo window.</p></div>
+<p>Promotional rates paired with mandatory fees can have an APR above the headline rate when the applicable disclosure rules treat those fees as finance charges. A "0% for 12 months" card or loan that changes afterward also produces different costs outside the promotional window.</p></div>
 
 <h2>The savings-side mirror: APY and AER</h2>
 <p>Savings products use a related but separate yield measure. A nominal rate ignores intra-year compounding; <strong>APY</strong> states one-year growth with compounding included under its assumptions. A 5% nominal rate compounded monthly is a 5.12% APY.</p>
