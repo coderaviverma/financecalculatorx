@@ -417,6 +417,7 @@ export function homePage(calcs, guides, v) {
   <section class="hero">
     <h1>${esc(site.tagline)}</h1>
     <p class="sub">Free calculators for loans, mortgages, investing, savings and debt — with documented formulas, worked examples, interactive charts, and downloadable tables or schedules where they add value.</p>
+    <p>Currency changes how amounts are displayed. Each calculator lists the assumptions it uses and any country-specific rules it models.</p>
     <div class="hero-search">
       <span class="s-icon">${I.search}</span>
       <input type="search" placeholder="Try “mortgage payment”, “EMI”, “pay off debt”…" aria-label="Search calculators" data-search-input aria-controls="hero-results" role="combobox" aria-expanded="false" aria-autocomplete="list" autocomplete="off">
