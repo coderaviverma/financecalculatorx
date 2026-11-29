@@ -10,7 +10,7 @@ export default {
     "Compare the longer-term costs of renting and buying, including ownership costs, home equity and the renter's invested savings.",
   cardDescription: "Net cost of buying vs renting year by year, with break-even and equity at your horizon.",
   scenarioHint: "Save your assumptions as Scenario A, then change one driver — rent growth, appreciation or how long you'll stay — and save Scenario B to see which path wins under each view.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   version: "1.0",
   popular: true,
   featured: true,

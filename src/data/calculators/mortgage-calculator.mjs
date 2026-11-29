@@ -9,7 +9,7 @@ export default {
   tagline:
     "Add principal, interest, property tax, insurance, PMI and HOA costs into one monthly home-payment estimate.",
   cardDescription: "Monthly estimate including entered tax, insurance, PMI and HOA, plus amortization.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   version: "1.0",
   popular: true,
   featured: true,

@@ -7,7 +7,7 @@ export default {
   description:
     "How essential expenses and a chosen number of months create an emergency-fund target, with a worked timeline and account characteristics to compare.",
   cardDescription: "Essential-expense targets, alternative months of cover, and a computed funding timeline.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   published: "2026-07-12",
   categories: ["savings", "personal"],
   aliases: [],

@@ -9,7 +9,7 @@ export default {
   tagline:
     "Choose a target payoff date and estimate the monthly payment needed, alongside the cost of keeping your current pace.",
   cardDescription: "The modeled monthly payment that retires your loan by a date you choose.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   version: "1.1",
   popular: false,
   featured: false,

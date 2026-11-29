@@ -9,7 +9,7 @@ export default {
   tagline:
     "Project an initial investment and monthly contributions, then view the result before and after an inflation adjustment.",
   cardDescription: "Growth projection with monthly contributions and inflation-adjusted results.",
-  lastReviewed: "2026-09-24",
+  lastReviewed: "2026-11-29",
   version: "1.1",
   popular: true,
   featured: true,

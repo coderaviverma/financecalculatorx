@@ -333,22 +333,41 @@
     return s + (item.p ? 3 : 0);
   }
   function attachSearch(input, resultsBox) {
-    let items = [], active = -1;
+    let items = [], active = -1, revision = 0;
+    resultsBox.setAttribute("role", "listbox");
+    resultsBox.setAttribute("aria-label", "Calculator results");
+    const close = () => {
+      revision++;
+      items = [];
+      active = -1;
+      resultsBox.hidden = true;
+      input.setAttribute("aria-expanded", "false");
+      input.removeAttribute("aria-activedescendant");
+    };
     const render = () => {
       resultsBox.innerHTML = "";
-      if (!items.length) { resultsBox.innerHTML = '<div class="none">No matching calculator. Try “loan”, “mortgage”, “savings”…</div>'; return; }
+      input.removeAttribute("aria-activedescendant");
+      if (!items.length) { resultsBox.innerHTML = '<div class="none" role="option" aria-disabled="true">No matching calculator. Try “loan”, “mortgage”, “savings”…</div>'; return; }
       items.forEach((it, i) => {
         const a = document.createElement("a");
         a.href = it.u;
+        a.id = `${resultsBox.id}-option-${i}`;
+        a.setAttribute("role", "option");
+        a.setAttribute("aria-selected", String(i === active));
+        a.tabIndex = -1;
         a.className = i === active ? "active" : "";
         a.innerHTML = `<span class="st">${it.t}</span><span class="sd">${it.d}</span>`;
         resultsBox.appendChild(a);
+        if (i === active) input.setAttribute("aria-activedescendant", a.id);
       });
     };
     const update = () => {
       const q = input.value.trim();
-      if (!q) { resultsBox.hidden = true; input.setAttribute("aria-expanded", "false"); return; }
+      close();
+      if (!q) return;
+      const request = revision;
       loadIndex().then(() => {
+        if (request !== revision) return;
         items = (index || []).map((it) => ({ it, s: score(it, q) })).filter((x) => x.s > 0)
           .sort((a, b) => b.s - a.s).slice(0, 8).map((x) => x.it);
         active = -1;
@@ -361,16 +380,19 @@
     input.addEventListener("input", update);
     input.addEventListener("focus", () => { if (input.value.trim()) update(); });
     input.addEventListener("keydown", (e) => {
-      if (resultsBox.hidden) return;
+      if (e.key === "Escape" || e.key === "Tab") {
+        if (e.key === "Escape" && !resultsBox.hidden) e.preventDefault();
+        close();
+        return;
+      }
+      if (resultsBox.hidden || !items.length) return;
       if (e.key === "ArrowDown") { e.preventDefault(); active = Math.min(items.length - 1, active + 1); render(); }
       else if (e.key === "ArrowUp") { e.preventDefault(); active = Math.max(0, active - 1); render(); }
       else if (e.key === "Enter" && active >= 0 && items[active]) { location.href = items[active].u; }
-      else if (e.key === "Escape") { resultsBox.hidden = true; input.setAttribute("aria-expanded", "false"); }
     });
     document.addEventListener("click", (e) => {
       if (resultsBox.contains(e.target) || e.target === input) return;
-      resultsBox.hidden = true;
-      input.setAttribute("aria-expanded", "false");
+      close();
     });
   }
   FCX.attachSearch = attachSearch;

@@ -7,7 +7,7 @@ export default {
   description:
     "Break the EMI formula into its parts, follow a ₹25 lakh example, and compare monthly reducing-balance pricing with a flat-rate quote.",
   cardDescription: "The EMI formula dissected, a ₹25 lakh loan computed by hand, and a flat-vs-reducing rate comparison.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   published: "2026-07-12",
   categories: ["loans"],
   aliases: [],
@@ -73,7 +73,7 @@ export default {
 <p>An illustrative affordability model can compare the EMI with a user-selected income ratio. Under that model, a longer tenure lowers the EMI and raises the principal that fits within the selected ratio, while also increasing total interest. This is scenario arithmetic, not an approval estimate; an institution defines its own income measure, limits and underwriting adjustments.</p>
 
 <h2>Floating rates: a reset can change your tenure or your EMI</h2>
-<p>A floating-rate reset changes at least one input in the amortization schedule. If the rate on the example loan rose from 8.5% to 9.5% at the outset while its payment stayed ₹21,695.58, modeled repayment would take about <strong>309 months instead of 240</strong>. Holding the 20-year tenure instead would produce a modeled EMI of ₹23,303.</p>
+<p>At a hypothetical reset, suppose ₹10,00,000 of principal and 120 monthly payments remain. At 8%, the modeled EMI is ₹12,132.76. If the nominal annual rate resets to 10%, keeping 120 payments raises the EMI to <strong>₹13,215.07</strong>. Keeping the original EMI instead takes <strong>140 payments</strong>, including a smaller final payment. Both scenarios start with the balance at the reset date and assume the new rate stays fixed, with interest calculated monthly and no fees or prepayments.</p>
 <p>For Indian commercial-bank loans within its scope, the RBI's current <a href="https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13140" rel="noopener">Responsible Business Conduct Directions</a> require communication of changes caused by a floating-rate reset and provide choices involving EMI, tenure and prepayment; any fixed-rate switch is subject to the bank's policy. Entity-specific RBI directions and the loan agreement govern other lenders and products.</p>
 
 <h2>Fees, moratoriums and step-up products</h2>

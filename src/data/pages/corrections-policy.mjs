@@ -5,8 +5,20 @@ export default {
   metaDescription:
     "How Finance Calculator X handles error reports: verification against the test suite, fixes, version bumps and transparent notes for material corrections.",
   lede: "How I reproduce, classify and correct a reported problem.",
-  lastUpdated: "2026-09-24",
+  lastUpdated: "2026-11-29",
   bodyHtml: `
+    <h2>November 29, 2026 corrections</h2>
+    <ul>
+      <li><a href="/loan-calculator/">Loan calculator:</a> corrected the eight-year interest and payment comparisons and clarified how withheld and financed fees affect proceeds.</li>
+      <li><a href="/personal-loan-calculator/">Personal loans:</a> corrected the worked APR to 12.58%, using the unrounded monthly payment.</li>
+      <li><a href="/guides/how-to-compare-loan-offers/">Loan offers:</a> clarified when the fee is paid and made the modeled APR and outlay figures consistent in the example and table.</li>
+      <li><a href="/investment-calculator/">Investment</a> and <a href="/compound-interest-calculator/">compound interest:</a> corrected worked growth and sensitivity figures.</li>
+      <li><a href="/early-loan-payoff-calculator/">Early loan payoff:</a> corrected the displayed compounding factor in the worked formula.</li>
+      <li><a href="/house-affordability-calculator/">Affordability</a> and <a href="/mortgage-calculator/">mortgages:</a> distinguished purchase price from principal, clarified the PMI shortcut and corrected the example's interest crossover.</li>
+      <li><a href="/guides/how-much-emergency-fund/">Emergency funds</a> and <a href="/guides/how-inflation-affects-savings/">inflation:</a> aligned the stated compounding assumptions with the examples.</li>
+      <li><a href="/rent-vs-buy-calculator/">Rent versus buy:</a> listed the assumptions needed to reproduce the worked example.</li>
+    </ul>
+
     <h2>September 24, 2026 corrections</h2>
     <ul>
       <li><a href="/loan-comparison-calculator/">Loan comparison:</a> fee recovery uses interest savings at full precision. A new selected-month table includes payments, outstanding principal and upfront fees, so loans can be compared at the same payoff date.</li>

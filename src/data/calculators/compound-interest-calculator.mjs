@@ -9,7 +9,7 @@ export default {
   tagline:
     "See how a starting balance and regular contributions grow, and separate what you deposit from the interest earned over time.",
   cardDescription: "Growth of a lump sum plus contributions, with any compounding frequency.",
-  lastReviewed: "2026-09-24",
+  lastReviewed: "2026-11-29",
   version: "1.0",
   popular: true,
   featured: true,

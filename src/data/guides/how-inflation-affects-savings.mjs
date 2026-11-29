@@ -7,7 +7,7 @@ export default {
   description:
     "Inflation changes the purchasing power of a future balance. Here is the real-return formula and the effect of alternative rate assumptions.",
   cardDescription: "The arithmetic of purchasing power: real returns, computed examples, and honest options for savers.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   published: "2026-07-12",
   categories: ["savings", "investment"],
   aliases: [],

@@ -10,7 +10,7 @@ export default {
     "Start with income, existing debts and a down payment to model a home-price range under adjustable debt-to-income limits.",
   cardDescription: "Home-price scenarios under selectable DTI limits, with the binding calculation named.",
   scenarioHint: "Save your situation as Scenario A, then change income, monthly debts or the lending standard and save Scenario B to see how much house the difference buys.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   version: "1.0",
   popular: true,
   featured: true,

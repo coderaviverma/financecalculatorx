@@ -9,7 +9,7 @@ export default {
   tagline:
     "Include a deducted origination fee when comparing a personal loan's payment, total interest and effective APR.",
   cardDescription: "Monthly payment, origination fee impact and effective APR for unsecured loans.",
-  lastReviewed: "2026-08-30",
+  lastReviewed: "2026-11-29",
   version: "1.1",
   popular: false,
   featured: false,
@@ -31,7 +31,7 @@ export default {
       <h2>How a deducted fee changes the cash received</h2>
       <p>This calculator models a fixed-rate installment offer with no pledged collateral field. It does not predict pricing, approval or the effect of an inquiry on a credit file. Enter the rate, term and fee from the written offer.</p>
       <p>The second input is the <strong>origination fee</strong>. This calculator assumes it is deducted from the disbursal. On the default $15,000 loan, a 2% fee means $14,700 reaches you while the payment is still calculated from $15,000. Some lenders charge or finance fees differently, so compare this assumption with the offer.</p>
-      <p>This calculator expresses that deducted fee as an effective APR. Solving for the rate at which 48 payments of $391.34 are worth the $14,700 received gives <strong>12.59%</strong>, more than a point above the quoted 11.5%. A 5% fee raises the modeled figure to <strong>14.27%</strong>. For a final comparison, use the lender's regulated APR disclosure because it may include charges or conventions beyond this calculator's single fee input.</p>
+      <p>This calculator expresses that deducted fee as an effective APR. Solving for the rate at which 48 payments of $391.34 are worth the $14,700 received gives <strong>12.58%</strong>, more than a point above the quoted 11.5%. A 5% fee raises the modeled figure to <strong>14.27%</strong>. For a final comparison, use the lender's regulated APR disclosure because it may include charges or conventions beyond this calculator's single fee input.</p>
       <p>A consolidation scenario can be compared with the current debts on the same payoff horizon. A purchase scenario can compare several terms. The calculator reports payments and total cost but does not select a term or borrowing purpose.</p>`,
     formulaHtml: `
       <p>The payment uses the standard amortization formula on the <em>full</em> loan amount:</p>
@@ -48,7 +48,7 @@ export default {
       <div class="example-block"><div class="ex-head">Example: $15,000 at 11.5% for 48 months with a 2% fee</div><div class="ex-body">
         <p>Monthly rate <code>r</code> = 0.115 ÷ 12 = 0.0095833; (1 + r)<sup>48</sup> = 1.58061.</p>
         <p>M = 15,000 × 0.0095833 × 1.58061 ÷ 0.58061 = <strong>$391.34 per month</strong>, and total interest over 48 payments is <strong>$3,784.09</strong>.</p>
-        <p>The 2% fee is <strong>$300</strong>, so the disbursal is <strong>$14,700</strong>. Finding the rate at which 48 payments of $391.34 are worth exactly $14,700 gives an effective APR of <strong>12.59%</strong>. The fee added 1.09 points to the true cost without touching the quoted rate.</p>
+        <p>The 2% fee is <strong>$300</strong>, so the disbursal is <strong>$14,700</strong>. Finding the rate at which 48 payments of $391.34 are worth exactly $14,700 gives an effective APR of <strong>12.58%</strong>. The fee added 1.08 percentage points to the modeled APR without touching the quoted rate.</p>
         <p>A competing no-fee offer at 12.25% would be the cheaper loan, despite its higher sticker rate.</p>
       </div></div>`,
     factorsHtml: `

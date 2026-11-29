@@ -7,7 +7,7 @@ export default {
   description:
     "Two loan offers rarely differ on one number alone. A repeatable process: normalize the quotes, weigh rate against fees, find the break-even, read the fine print.",
   cardDescription: "A repeatable process for choosing between loans: normalize, compute totals, break-even, fine print.",
-  lastReviewed: "2026-09-24",
+  lastReviewed: "2026-11-29",
   published: "2026-07-12",
   categories: ["loans", "personal"],
   aliases: [],
@@ -42,9 +42,9 @@ export default {
 
 <h2>Step 4: A computed case study</h2>
 <div class="example-block"><div class="ex-head">$20,000 over 60 months: Offer A at 8.9%, no fee vs Offer B at 7.4%, $500 origination fee</div><div class="ex-body">
-<p><strong>Offer A:</strong> payment $414.20/month; total paid $24,852; total interest $4,852. APR = 8.9% (no fees).</p>
-<p><strong>Offer B:</strong> payment $399.81/month; total paid $23,989 plus the $500 fee = <strong>$24,489</strong>; total interest $3,989. Folding the fee in, the APR is about <strong>8.5%</strong>.</p>
-<p><strong>Verdict held to term:</strong> B wins by $363 despite the fee, because the rate advantage of $14.39/month outlasts the $500 head start A gets.</p>
+<p><strong>Offer A:</strong> payment $414.20/month; total paid $24,851.83; total interest $4,851.83. With no fees and the same monthly rate convention, the modeled APR is 8.90%.</p>
+<p><strong>Offer B:</strong> payment $399.81/month; scheduled payments of $23,988.56 plus the $500 fee paid separately at signing give a total outlay of <strong>$24,488.56</strong>. That upfront cash payment reduces net cash received at origination to $19,500 for the APR calculation, giving a modeled APR of <strong>8.47%</strong>.</p>
+<p><strong>Held to term:</strong> B costs $363.27 less including the fee. Totals are calculated before rounding the monthly payments.</p>
 <p><strong>Early-payoff comparison:</strong> after payment 23, payments already made plus remaining principal and upfront fees total $22,885.91 for A and $22,886.11 for B. After payment 24, those totals are $22,984.99 and $22,967.45, so B is lower by $17.54. The first crossover is <strong>month 24</strong>, assuming no settlement charges. Dividing the fee by the monthly payment difference omits the different balances still owed.</p>
 <p><strong>Model boundary:</strong> compare <code>payments already made + remaining principal + upfront fees + settlement charges</code> at the same exit date. This example settles immediately after a scheduled payment and excludes settlement penalties and interest between payment dates. Those costs can change the result. Early-payoff case corrected on 24 September 2026.</p>
 <p><strong>Separate example: compare offers that deliver the same cash.</strong> Suppose both quotes use a 12% nominal annual rate and 36 month-end payments, and you need $12,000 in hand. With no fee, $12,000 of principal gives a modeled payment of $398.57. If the second offer adds a $500 fee to the financed balance, you still receive $12,000 but repay $12,500 of principal, at $415.18 per month. The second offer adds $597.86 to total repayments: the $500 fee plus $97.86 of interest on that fee. Totals use unrounded payments. If the fee were withheld from a $12,000 balance instead, the cash received would be $11,500, so the offers would no longer fund the same expense.</p>
@@ -56,8 +56,8 @@ export default {
 <tr><td>Rate / term</td><td>8.9% / 60 mo</td><td>7.4% / 60 mo</td></tr>
 <tr><td>Mandatory fee</td><td>$0</td><td>$500</td></tr>
 <tr><td>Monthly payment</td><td>$414.20</td><td>$399.81</td></tr>
-<tr><td>Total cost (incl. fee)</td><td>$24,852</td><td>$24,489</td></tr>
-<tr><td>APR</td><td>8.9%</td><td>≈8.5%</td></tr>
+<tr><td>Total outlay (incl. fee)</td><td>$24,851.83</td><td>$24,488.56</td></tr>
+<tr><td>Modeled APR</td><td>8.90%</td><td>8.47%</td></tr>
 <tr><td>Exit outlay after payment 23, no settlement charges</td><td>$22,885.91</td><td>$22,886.11</td></tr>
 <tr><td>Exit outlay after payment 24, no settlement charges</td><td>$22,984.99</td><td>$22,967.45</td></tr>
 </tbody>
