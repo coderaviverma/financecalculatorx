@@ -48,7 +48,7 @@ export default {
 <p>If the essential-expense figure is unknown, the <a href="/budget-calculator/">Budget Calculator</a> can total the categories entered. Review irregular obligations as well as one ordinary month before using that total.</p>
 
 <h2>How long it takes to build</h2>
-<p>Suppose this household can direct $400/month to the fund, held in a savings account earning 4% APY. Simulating month by month:</p>
+<p>Suppose this household adds $400 at each month-end and the balance earns a 4% nominal annual rate compounded monthly. Simulating month by month:</p>
 <ul>
 <li><strong>One-month buffer ($3,200):</strong> reached in <strong>8 months</strong>.</li>
 <li><strong>3-month target ($9,600):</strong> reached in <strong>24 months</strong>.</li>

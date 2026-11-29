@@ -58,7 +58,7 @@ export default {
         <li><strong>Rate.</strong> The payment cap is fixed by income, so rate changes hit the price directly: at 5.5% the default inputs afford $372,870; at 7.5%, $310,303. A 2% rate swing moves the budget by about $62,600 with nothing else changing.</li>
         <li><strong>Existing debts.</strong> These change the result only when the back-end calculation binds. A $100 reduction in the entered monthly amount raises the modelled loan by roughly $15,800 at 6.5% over 30 years.</li>
         <li><strong>Down payment.</strong> The entered cash adds to the modelled price dollar-for-dollar. PMI is not calculated here, even if the implied down-payment percentage is below a lender's applicable threshold; use the <a href="/down-payment-calculator/">down payment calculator</a> for a separate PMI scenario.</li>
-        <li><strong>Term.</strong> A 15-year term supports a smaller loan for the same payment ($256,965 versus $339,018 on the defaults), trading purchase power for a faster payoff.</li>
+        <li><strong>Term.</strong> At the same payment and down payment, a 15-year term supports a lower purchase price than a 30-year term ($256,965 versus $339,018 in this example).</li>
       </ul>`,
     limitationsHtml: `
       <ul>

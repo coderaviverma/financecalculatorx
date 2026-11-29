@@ -43,7 +43,7 @@ export default {
 
 <h2>"My balance grew" can still mean "I got poorer"</h2>
 <p>A positive nominal rate can still produce a negative real return: the balance rises while its purchasing power falls. Take an account paying 0.5% during 3% inflation. The real return is 1.005 ÷ 1.03 − 1 = <strong>−2.43% per year</strong>.</p>
-<p>Over a decade, $10,000 in that example grows to $10,513 on paper. Deflated, it is worth <strong>$7,822</strong> in today's money. The account added $513 while purchasing power fell by roughly $2,178 overall. Run your own rate and horizon through the <a href="/savings-calculator/">savings calculator</a> and compare it with an inflation assumption relevant to your currency and goal.</p>
+<p>With annual compounding, $10,000 in that example grows to $10,511.40 over a decade. Deflated, it is worth <strong>$7,821.47</strong> in today's money. The account added $511.40 while purchasing power fell by $2,178.53. Run your own rate and horizon through the <a href="/savings-calculator/">savings calculator</a> and compare it with an inflation assumption relevant to your currency and goal.</p>
 
 <div class="callout warn"><span class="c-title">The illusion is strongest when inflation is highest</span>
 <p>A higher nominal deposit rate can still produce a negative real return. A 6% deposit rate during 8% inflation is a −1.85% real return, while 2% interest during 3% inflation is −0.97%. Comparing both the nominal rate and inflation assumption reveals the modeled purchasing-power change.</p>

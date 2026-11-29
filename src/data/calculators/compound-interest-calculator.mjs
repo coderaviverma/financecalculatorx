@@ -55,12 +55,12 @@ export default {
         <p>Here r ⁄ m = 0.06 ⁄ 12 = 0.005 and m·t = 120 periods.</p>
         <p>FV = 5,000 × (1.005)<sup>120</sup> = 5,000 × 1.81940 = <strong>$9,096.98</strong>.</p>
         <p>The money nearly doubles: $4,096.98 of interest on $5,000 invested. A quick sanity check with the Rule of 72: 72 ÷ 6 = 12, so at 6% money doubles in roughly 12 years — consistent with being <em>almost</em> doubled at year 10.</p>
-        <p>Adding just $50/month to the same account would push the 10-year result to $17,289: the contributions add $6,000 of deposits but $2,192 of extra interest on top.</p>
+        <p>Adding $50 at each month-end raises the 10-year result to $17,290.95. That includes $6,000 in additional deposits and $2,193.97 in additional interest.</p>
       </div></div>`,
     factorsHtml: `
       <ul>
-        <li><strong>Time changes the growth period.</strong> Growth compounds on itself, so doubling the time far more than doubles the interest. $200/month at 7% earns ≈ $19k interest over 10 years, but ≈ $86k over 20 (with a $10k start).</li>
-        <li><strong>Rate.</strong> Small rate differences compound into large outcome differences: 6% vs 8% on the default example is roughly $128k vs $164k after 20 years.</li>
+        <li><strong>Time changes the growth period.</strong> With a $10,000 starting balance, $200 monthly deposits and 7% compounded monthly, modeled interest is about $20,714 over 10 years and $86,573 over 20 years.</li>
+        <li><strong>Rate.</strong> With the same balance and deposits, 6% and 8% compounded monthly project about $125,510 and $167,072 after 20 years, respectively.</li>
         <li><strong>Contribution timing and regularity.</strong> Contributions made earlier compound longer. Skipping early years costs more than the same gap later.</li>
         <li><strong>Compounding frequency.</strong> Changing the frequency while holding the nominal rate fixed changes the effective yield. Enter an effective annual yield with Yearly compounding to avoid counting compounding twice.</li>
       </ul>`,

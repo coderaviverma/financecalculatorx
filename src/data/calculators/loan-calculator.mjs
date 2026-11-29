@@ -20,7 +20,7 @@ export default {
     howToHtml: `
       <p>Enter the amount you plan to borrow, the annual interest rate and the repayment term. The results show the modeled monthly payment, total interest and month-by-month schedule.</p>
       <ul>
-        <li><strong>Loan amount</strong> is the principal you receive, before any fees are deducted.</li>
+        <li><strong>Loan amount</strong> is the principal borrowed. A fee withheld at disbursement reduces the cash you receive.</li>
         <li><strong>Interest rate</strong> is the annual nominal rate used in this model. A disclosed APR can be higher when the applicable rules include an origination fee. The <a href="/loan-comparison-calculator/">Loan Comparison Calculator</a> models fees explicitly.</li>
         <li><strong>Term</strong> switches between years and months with the toggle. Enter the number of payments from the written offer.</li>
         <li><strong>Extra monthly payment</strong> is optional. Anything you add is applied directly to principal, and the schedule, payoff date and interest figures update to show the effect.</li>
@@ -55,7 +55,7 @@ export default {
         <li><strong>Interest rate.</strong> In the five-year example, increasing the annual rate from 7.5% to 8.5% adds about $9.57 per month and $574.30 in total interest.</li>
         <li><strong>Term length.</strong> In this example, the same $20,000 at 7.5% costs $4,045.54 in interest over 5 years and $6,657.03 over 8 years. The longer term lowers the monthly payment by $123.08 and raises total interest by $2,611.49.</li>
         <li><strong>Extra payments.</strong> Every unit of currency paid early is removed from the balance for all remaining months. Earlier is better; even irregular extra payments help.</li>
-        <li><strong>Fees.</strong> Origination or processing fees don't change the payment math but raise the true cost of borrowing. Compare loans on APR, not the nominal rate, when fees differ.</li>
+        <li><strong>Fees.</strong> This model excludes fees from the scheduled payment. A withheld fee reduces net proceeds, while a financed fee increases the balance on which payments are calculated.</li>
       </ul>`,
     limitationsHtml: `
       <ul>

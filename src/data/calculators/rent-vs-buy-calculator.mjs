@@ -55,6 +55,7 @@ export default {
       <div class="example-block"><div class="ex-head">Example: $400,000 home vs $1,900 rent, 10-year stay (defaults)</div><div class="ex-body">
         <p>Buyer's upfront: $80,000 down + 3% closing = <strong>$92,000</strong>. Mortgage: $320,000 at 6.5% → <strong>$2,022.62</strong>/month P&amp;I.</p>
         <p>Renter's year 1: 1,900 × 12 = $22,800 of rent, minus $5,520 earned on the $92,000 kept invested at 6% → net <strong>$17,280</strong>. Buyer's year 1 net: <strong>$53,829</strong> — the transaction costs dominate early.</p>
+        <p>To reproduce this example, use 3.5% annual rent growth, 3.5% annual home appreciation, 1.1% annual property tax, $1,600 annual insurance, 1% annual maintenance, 3% buying costs, 6% selling costs and a 6% annual investment return. These are illustrative model inputs.</p>
         <p>By year 10 the home is worth $564,240, equity is <strong>$292,956</strong>, and the cumulative nets are $193,606 (buy) vs $194,718 (rent). Break-even lands in <strong>year 10</strong>; buying finishes about <strong>$1,112</strong> ahead.</p>
       </div></div>`,
     factorsHtml: `

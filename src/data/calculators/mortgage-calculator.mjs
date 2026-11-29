@@ -30,7 +30,7 @@ export default {
     explanationHtml: `
       <h2>The payment is more than the loan</h2>
       <p>A principal-and-interest quote leaves out costs such as property tax, home insurance, mortgage insurance and association dues. Depending on the loan and location, some of those amounts may be collected through an escrow account and some may be paid separately. This calculator places them in one monthly planning figure so they are not lost beside the loan payment.</p>
-      <p>The P&amp;I portion follows standard amortization: interest accrues monthly on the remaining balance, so early payments are interest-heavy and the balance falls slowly at first. On a $280,000 loan at 6.5% over 30 years, the first payment of $1,769.79 includes $1,516.67 of interest and only $253.12 of principal. It takes until roughly year 19 before more than half of each payment goes to principal. That lag is why extra payments and shorter terms make such a dramatic difference to total cost.</p>
+      <p>The P&amp;I portion follows standard amortization: interest accrues monthly on the remaining balance, so early payments are interest-heavy and the balance falls slowly at first. On a $280,000 loan at 6.5% over 30 years, the first payment of $1,769.79 includes $1,516.67 of interest and only $253.12 of principal. It takes until payment 233, in year 20, before more than half of each payment goes to principal. That lag is why extra payments and shorter terms make such a dramatic difference to total cost.</p>
       <p><strong>PMI (private mortgage insurance)</strong> protects the lender rather than the borrower. This calculator uses your PMI input while the modeled balance is above 80% of the purchase price, then removes it from the estimate. Real cancellation rules depend on the loan type, payment history, property value and jurisdiction, so check the servicer's requirements instead of treating the modeled end month as a promise.</p>
       <p>Tax and insurance are separate from loan principal and interest and can continue after payoff. This model holds both entered annual amounts constant; actual bills can rise or fall.</p>`,
     formulaHtml: `
@@ -69,7 +69,7 @@ export default {
       </ul>
       <h3>Sources and references</h3>
       <ul>
-        <li><a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/" rel="noopener">CFPB: When can I remove private mortgage insurance (PMI)?</a> — basis for the 80% request / 78% automatic cancellation convention modeled here.</li>
+        <li><a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/" rel="noopener">CFPB: When can I remove private mortgage insurance (PMI)?</a> — explains when borrowers with covered U.S. mortgages can request cancellation at 80% of original value and when scheduled automatic termination generally applies at 78%, subject to the applicable conditions. This calculator uses an 80% purchase-price shortcut only.</li>
         <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/" rel="noopener">CFPB: Interest rate vs APR</a> — why the quoted rate differs from the loan's true annual cost when fees exist.</li>
       </ul>`,
   },

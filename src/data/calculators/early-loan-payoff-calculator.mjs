@@ -52,8 +52,8 @@ export default {
       <p>Because the plan ends in exactly <code>n</code> level payments, its total interest is simply <code>A × n − B</code>. The extra needed each month is <code>A</code> minus your current payment, floored at zero. Your current pace, for comparison, comes from the payoff-time formula (<em>nper</em>); if the current payment doesn't exceed <code>B × r</code>, that pace never terminates. The required payment for your target exists regardless, because it's computed from the balance, rate and deadline alone.</p>`,
     exampleHtml: `
       <div class="example-block"><div class="ex-head">Example: $18,000 at 7.5%, gone in 36 months</div><div class="ex-body">
-        <p>Monthly rate <code>r</code> = 0.075 ÷ 12 = 0.00625, and (1.00625)<sup>36</sup> = 1.25179.</p>
-        <p>A = 18,000 × 0.00625 × 1.25179 ÷ 0.25179 = <strong>$559.91 per month</strong>, which is $179.91 above the current $380 payment.</p>
+        <p>Monthly rate <code>r</code> = 0.075 ÷ 12 = 0.00625, and (1.00625)<sup>36</sup> ≈ 1.25145.</p>
+        <p>Using the unrounded factor, A = 18,000 × 0.00625 × (1.00625)<sup>36</sup> ÷ [(1.00625)<sup>36</sup> − 1] = <strong>$559.91 per month</strong>, which is $179.91 above the current $380 payment.</p>
         <p>Interest on the 36-month plan is 559.91 × 36 − 18,000 = <strong>$2,156.83</strong>. Staying at $380 would take 57 months and $3,410.84 of interest, so the deadline saves <strong>$1,254.01</strong> and finishes 21 months sooner.</p>
       </div></div>`,
     factorsHtml: `

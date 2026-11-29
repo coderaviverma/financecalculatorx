@@ -55,7 +55,7 @@ export default {
       </div></div>`,
     factorsHtml: `
       <ul>
-        <li><strong>Return assumption.</strong> The same inputs at 6% instead of 8% project $412k nominal, a 25% smaller result from a two-point change.</li>
+        <li><strong>Return assumption.</strong> The same inputs at 6% instead of 8% project about $391,000 nominal, roughly 29% below the 8% projection.</li>
         <li><strong>Time horizon.</strong> Growth is back-loaded in the constant-return example: the final 5 years add more than the first 12 combined.</li>
         <li><strong>Contribution level.</strong> Doubling the monthly amount roughly doubles the annuity part of the result — and unlike returns, contributions are fully under your control.</li>
         <li><strong>Inflation.</strong> Doesn't change the statement balance, but changes what it's worth: at 4% instead of 3%, the example's real value drops from $262k to about $206k.</li>
@@ -85,7 +85,7 @@ export default {
     },
     {
       q: "How do fees change the projection?",
-      aHtml: `<p>The tool has no separate fee field, so a net-return scenario can subtract an entered recurring percentage cost from the gross assumption. Changing 8% to 7% lowers the default 25-year projection by about $84,000. Transaction fees and taxes may not be equivalent to a constant annual reduction and need separate treatment.</p>`,
+      aHtml: `<p>The tool has no separate fee field, so a net-return scenario can subtract an entered recurring percentage cost from the gross assumption. Changing 8% to 7% lowers the default 25-year projection by about $86,600. Transaction fees and taxes may not be equivalent to a constant annual reduction and need separate treatment.</p>`,
     },
     {
       q: "Can I model retirement withdrawals with this?",
