@@ -5,7 +5,7 @@ export default {
   metaDescription:
     "How Finance Calculator X handles calculator inputs, local preferences, optional analytics, hosting logs, shared links and any future advertising.",
   lede: "Calculator inputs stay in your browser during normal use. Optional analytics does not load unless you allow it.",
-  lastUpdated: "2026-08-30",
+  lastUpdated: "2026-11-29",
   bodyHtml: `
     <h2>Calculator inputs during normal use</h2>
     <p>Every calculation on Finance Calculator X runs in your web browser. During normal use, the amounts, rates, debt labels, incomes and goals you enter are not submitted to Finance Calculator X, Google Analytics or an advertising service. Saved scenarios stay in this browser unless you deliberately export or share them.</p>
@@ -30,7 +30,7 @@ export default {
     <p>To choose a sensible default display currency, we ask Cloudflare's edge for your approximate <strong>country</strong> (a two-letter code such as US, GB or IN). This resolution happens at the network edge — your IP address is not sent to any third-party geolocation service and is not stored by us. We use only the country code, and only to pick a currency format; you can override it at any time from the currency menu in the header, and your choice then takes precedence.</p>
 
     <h2>Analytics</h2>
-    <p><strong>Google Analytics 4 is optional and does not load unless you select “Allow analytics.”</strong> If you decline or have not yet chosen, the Google tag is not requested and Analytics cookies are not set by this site. You can reopen <em>Privacy choices</em> in the footer and change your choice at any time.</p>
+    <p><strong>Google Analytics 4 is optional and does not load unless you select “Allow analytics.”</strong> If you decline or have not yet chosen, the Google tag is not requested and Analytics cookies are not set by this site. The <em>Privacy choices</em> link in the footer takes you to the controls on this page. You can change your choice at any time.</p>
     <p>After opt-in, GA4 helps us understand aggregate page use and navigation. Before sending a page location or referrer, the site removes every query string and fragment, including calculator inputs, shared-link state, directory search terms, campaign parameters and advertising click identifiers.</p>
     <p>Custom events contain only coarse interaction labels or counts; they do not contain calculator inputs, saved scenarios, shared-link state or raw search terms. Google may still process information such as an online identifier, device/browser details and approximate location after you consent. Google's handling is described at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
     <p>Withdrawing consent disables future Analytics collection on this browser and removes Google Analytics cookies accessible to the site. It does not retroactively erase data Google already received. You may also use the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a>.</p>

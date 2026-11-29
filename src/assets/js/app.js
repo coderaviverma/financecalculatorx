@@ -57,6 +57,7 @@
     analyticsConsent = value === "granted" ? "granted" : "denied";
     try { localStorage.setItem(CONSENT_KEY, analyticsConsent); } catch {}
     document.getElementById("analytics-consent")?.setAttribute("hidden", "");
+    renderAnalyticsChoice();
     if (analyticsConsent === "granted") loadAnalytics();
     else {
       window["ga-disable-" + ga4] = true;
@@ -65,22 +66,23 @@
     }
   }
 
-  function showConsent(focus) {
-    const banner = document.getElementById("analytics-consent");
-    if (!banner || !ga4) return;
-    banner.removeAttribute("hidden");
-    if (focus) banner.querySelector("[data-consent]")?.focus();
+  function renderAnalyticsChoice() {
+    const status = document.querySelector("[data-analytics-choice]");
+    if (!status) return;
+    status.textContent = analyticsConsent === "granted" ? "Optional analytics is allowed."
+      : analyticsConsent === "denied" ? "Optional analytics is declined."
+      : "Optional analytics is off. You have not made a choice.";
   }
 
   function initConsent() {
     document.querySelectorAll("[data-consent]").forEach((button) => button.addEventListener("click", () => setAnalyticsConsent(button.dataset.consent)));
-    document.querySelectorAll("[data-privacy-settings]").forEach((button) => button.addEventListener("click", () => showConsent(true)));
+    renderAnalyticsChoice();
     if (analyticsConsent !== "granted") {
       // Remove cookies left by the pre-consent implementation for returning
       // visitors, including when their stored choice is already "denied".
       window["ga-disable-" + ga4] = true;
       removeAnalyticsCookies();
-      if (!analyticsConsent) showConsent(false);
+      if (ga4 && !analyticsConsent) document.getElementById("analytics-consent")?.removeAttribute("hidden");
     }
   }
 

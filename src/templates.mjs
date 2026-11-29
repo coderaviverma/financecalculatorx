@@ -84,10 +84,17 @@ function footerHtml() {
     </div>
     <div class="footer-legal">
       <p>© ${new Date().getFullYear()} ${esc(site.name)}. All calculators produce estimates for education and information — not financial, investment, tax or legal advice. <a href="/disclaimer/">Read the full disclaimer</a>.</p>
-      ${site.ga4 ? `<button type="button" class="privacy-choice" data-privacy-settings>Privacy choices</button>` : ""}
+      ${site.ga4 ? `<a class="privacy-choice" href="/privacy-policy/#privacy-choices">Privacy choices</a>` : ""}
     </div>
   </div>
 </footer>`;
+}
+
+function analyticsChoiceButtons() {
+  return `<div class="consent-actions">
+    <button type="button" class="btn btn-ghost btn-sm" data-consent="denied">Decline</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-consent="granted">Allow analytics</button>
+  </div>`;
 }
 
 function consentHtml() {
@@ -97,10 +104,7 @@ function consentHtml() {
     <h2 id="consent-title">Optional analytics</h2>
     <p id="consent-copy">Allow optional Google Analytics cookies to help us understand which calculators are useful. Calculator inputs, search terms, URL query strings and fragments are excluded. <a href="/privacy-policy/">Privacy policy</a>.</p>
   </div>
-  <div class="consent-actions">
-    <button type="button" class="btn btn-ghost btn-sm" data-consent="denied">Decline</button>
-    <button type="button" class="btn btn-ghost btn-sm" data-consent="granted">Allow analytics</button>
-  </div>
+  ${analyticsChoiceButtons()}
 </aside>`;
 }
 
@@ -157,7 +161,7 @@ ${header(p.path)}
 ${p.content}
 </main>
 ${footerHtml()}
-${consentHtml()}
+${p.path === "/privacy-policy/" ? "" : consentHtml()}
 <script src="/assets/js/app.js?v=${p.v}" defer></script>
 ${(p.scripts || []).map((s) => `<script src="${s}?v=${p.v}" defer></script>`).join("\n")}
 </body>
@@ -620,6 +624,11 @@ export function staticPage(p, v) {
       ${p.lede ? `<p class="lede">${esc(p.lede)}</p>` : ""}
       ${p.lastUpdated ? `<div class="review-line"><span>Last updated: <time datetime="${p.lastUpdated}">${new Date(p.lastUpdated + "T00:00:00Z").toLocaleDateString("en", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></span></div>` : ""}
     </div>
+    ${p.slug === "privacy-policy" && site.ga4 ? `<section id="privacy-choices" aria-labelledby="privacy-choices-title">
+      <h2 id="privacy-choices-title">Privacy choices</h2>
+      <p data-analytics-choice role="status">Optional analytics is off unless you have allowed it.</p>
+      ${analyticsChoiceButtons()}
+    </section>` : ""}
     ${p.bodyHtml}
   </article>
 </div>`;

@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { runInNewContext } from "node:vm";
-import { base, ldOrg, notFound, SHARE_CAPTURE } from "../src/templates.mjs";
+import { base, ldOrg, notFound, SHARE_CAPTURE, staticPage } from "../src/templates.mjs";
 import { site } from "../src/data/site.mjs";
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -130,7 +130,7 @@ test("stored consent loads analytics before calculator boot events fire", () => 
   assert.match(app, /^  if \(analyticsConsent === "granted"\) loadAnalytics\(\);/m);
 });
 
-test("analytics is consent-gated and strips sensitive URL components", () => {
+test("analytics is consent-gated and strips sensitive URL components", async () => {
   const app = source("src/assets/js/app.js");
   assert.match(app, /analyticsConsent !== "granted"/);
   assert.doesNotMatch(app, /window\.__FCX_ATTRIBUTION_PARAMS/);
@@ -139,8 +139,15 @@ test("analytics is consent-gated and strips sensitive URL components", () => {
   assert.match(app, /return location\.origin \+ location\.pathname/);
   assert.match(app, /page_location: cleanPageLocation\(\)/);
   assert.match(app, /page_referrer: cleanReferrer\(\)/);
-  assert.match(app, /if \(analyticsConsent !== "granted"\) \{[\s\S]*?removeAnalyticsCookies\(\);[\s\S]*?if \(!analyticsConsent\) showConsent\(false\);/);
+  assert.match(app, /if \(analyticsConsent !== "granted"\) \{[\s\S]*?removeAnalyticsCookies\(\);[\s\S]*?if \(ga4 && !analyticsConsent\) document\.getElementById\("analytics-consent"\)\?\.removeAttribute\("hidden"\);/);
   assert.doesNotMatch(app, /calculator_search_used", \{[^}]*\bq\b/);
+  const { default: privacy } = await import("../src/data/pages/privacy-policy.mjs");
+  const html = staticPage(privacy, "test");
+  if (site.ga4) {
+    assert.match(html, /href="\/privacy-policy\/#privacy-choices"/);
+    assert.match(html, /<section id="privacy-choices"[^>]*>[\s\S]*?data-consent="denied"[\s\S]*?data-consent="granted"[\s\S]*?<\/section>/);
+    assert.doesNotMatch(html, /id="analytics-consent"/);
+  }
 });
 
 test("author profiles belong to the named founder in organization schema", () => {
