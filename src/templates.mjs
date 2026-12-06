@@ -102,7 +102,7 @@ function consentHtml() {
   return `<aside class="consent-banner" id="analytics-consent" role="dialog" aria-labelledby="consent-title" aria-describedby="consent-copy" hidden>
   <div>
     <h2 id="consent-title">Optional analytics</h2>
-    <p id="consent-copy">Allow optional Google Analytics cookies to help us understand which calculators are useful. Calculator inputs, search terms, URL query strings and fragments are excluded. <a href="/privacy-policy/">Privacy policy</a>.</p>
+    <p id="consent-copy">Optional Google Analytics cookies measure site use. Calculator inputs stay private. <a href="/privacy-policy/">Privacy policy</a>.</p>
   </div>
   ${analyticsChoiceButtons()}
 </aside>`;
