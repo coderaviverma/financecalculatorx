@@ -31,9 +31,9 @@ export default {
 <div class="example-block"><div class="ex-head">Example: ₹25,00,000 home loan at 8.5% for 20 years (240 months)</div><div class="ex-body">
 <p><strong>Step 1 (monthly rate):</strong> r = 8.5 ÷ 100 ÷ 12 = 0.0070833.</p>
 <p><strong>Step 2 (compounding factor):</strong> (1.0070833)<sup>240</sup> = 5.441243. (Twenty years of monthly compounding multiplies a rupee about 5.4 times.)</p>
-<p><strong>Step 3 (numerator):</strong> P × r × factor = 25,00,000 × 0.0070833 × 5.441243 ≈ 96,355.</p>
+<p><strong>Step 3 (numerator):</strong> P × r × factor = 25,00,000 × 0.0070833 × 5.441243 ≈ 96,355.34.</p>
 <p><strong>Step 4 (denominator):</strong> factor − 1 = 4.441243.</p>
-<p><strong>Step 5 (divide):</strong> 96,355 ÷ 4.441243 = <strong>₹21,695.58 per month</strong>.</p>
+<p><strong>Step 5 (divide):</strong> Dividing the unrounded numerator by the unrounded denominator gives <strong>₹21,695.58 per month</strong>.</p>
 <p>Over 240 months that is ₹52,06,939 paid in total: the ₹25,00,000 borrowed plus <strong>₹27,06,939 of modeled interest</strong>, more than the principal in this scenario. The <a href="/emi-calculator/">EMI calculator</a> shows the month-by-month split for other inputs under the same assumptions.</p>
 </div></div>
 

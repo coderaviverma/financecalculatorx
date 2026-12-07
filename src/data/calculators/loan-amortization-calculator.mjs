@@ -78,7 +78,7 @@ export default {
     },
     {
       q: "What is the principal/interest crossover and does it matter?",
-      aHtml: `<p>It is the first payment where more than half goes to principal — payment #103 (January 2035) on the default loan. It has no contractual significance, but it is a useful milestone: before it, prepayments and refinancing decisions have their largest effect; after it, the majority of the lifetime interest is already paid and those levers weaken. Knowing your crossover date tells you which side of that divide you are on.</p>`,
+      aHtml: `<p>It is the first payment where more than half goes to principal — payment #103 (January 2035) on the default loan. The crossover describes the split of a single payment. For example, on a $200,000 loan at 6% for 15 years, principal first exceeds interest at payment 43, after about 38.2% of the scheduled lifetime interest has been paid. The interest column shows how much interest has accrued through any payment. Subtract that sum from total interest to see how much the original schedule still includes.</p>`,
     },
     {
       q: "How do I reconcile this schedule with my lender's statement?",

@@ -39,6 +39,12 @@ export default {
 </tbody>
 </table></div>
 
+<p>Both links load the same loan and one-time prepayment. Change the payment month to see how much interest and time the model shows for another date. The calculator keeps the selected display currency.</p>
+<ul>
+<li><a href="/extra-payment-calculator/#calc=amount%3D300000%26rate%3D6.5%26term%3D360%26termUnit%3Dy%26extraMonthly%3D0%26extraYearly%3D0%26extraOnce%3D2400%26onceMonth%3D12">Replay payment at month 12</a></li>
+<li><a href="/extra-payment-calculator/#calc=amount%3D300000%26rate%3D6.5%26term%3D360%26termUnit%3Dy%26extraMonthly%3D0%26extraYearly%3D0%26extraOnce%3D2400%26onceMonth%3D180">Replay payment at month 180</a></li>
+</ul>
+
 <p>These savings are nominal amounts spread over many years, so a distant dollar of interest avoided is worth less in today's money. The comparison still shows why timing matters: the same $2,400 prepayment has more months to affect the schedule when it is made earlier. Model the actual balance and payment rules with the <a href="/extra-payment-calculator/">extra payment calculator</a> or the <a href="/mortgage-payoff-calculator/">mortgage payoff calculator</a>.</p>
 
 <h2>The calculation assumes principal application</h2>
