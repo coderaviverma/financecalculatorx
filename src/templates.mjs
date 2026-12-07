@@ -601,7 +601,7 @@ export function guidesIndex(guides, v) {
   return base({
     path: "/guides/",
     title: "Finance Guides — Interest, Loans, Investing & Debt Explained",
-    description: "Educational guides behind the calculators: how loan interest and amortization work, APR vs interest rate, compound interest, debt strategies, inflation and more.",
+    description: "Explore loan interest, APR, debt payoff, compound growth and inflation through worked examples you can try in the linked calculators.",
     jsonld: [ldBreadcrumbs(crumbs), ldOrg()],
     adsAllowed: true,
     content,

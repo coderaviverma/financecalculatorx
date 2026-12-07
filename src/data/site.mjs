@@ -61,7 +61,7 @@ export const categories = [
     tagline: "Estimate home costs, affordability, refinancing and early payoff.",
     metaTitle: "Mortgage Calculators — Payment, Affordability, Payoff & Refinance",
     metaDescription:
-      "Eight mortgage and home calculators: monthly payment with taxes and insurance, affordability, amortization, early payoff, down payment, refinancing and rent vs buy.",
+      "Estimate mortgage payments with taxes and insurance, test affordability and down payments, or compare refinancing, early payoff and renting versus buying.",
     introHtml: `
       <p>A mortgage can stay with you for decades, so a modest change in the rate, term or extra payment can materially change the final cost. The <a href="/mortgage-calculator/">Mortgage Calculator</a> estimates principal, interest, property tax, home insurance, PMI and HOA fees together. The <a href="/house-affordability-calculator/">House Affordability Calculator</a> starts with income and current debts to estimate a price range from debt-to-income limits.</p>
       <p>If you already own, the <a href="/mortgage-payoff-calculator/">Mortgage Payoff Calculator</a> models how extra payments change the schedule, while the <a href="/refinance-calculator/">Refinance Calculator</a> compares payment and modeled cost after entered closing costs. The <a href="/rent-vs-buy-calculator/">Rent vs Buy Calculator</a> compares the selected multi-year cash flows for both paths, including an assumed return on cash not used for a down payment.</p>`,
@@ -80,7 +80,7 @@ export const categories = [
     tagline: "Explore compound growth, regular investing, future value and returns.",
     metaTitle: "Investment Calculators — Compound Interest, SIP, ROI & Future Value",
     metaDescription:
-      "Eight investment calculators: compound interest, investment growth, SIP, lump sum, future value, present value, ROI and simple interest — with year-by-year tables and charts.",
+      "Model compound growth, SIP contributions and lump-sum investing. Calculate ROI, simple interest, and the present or future value of money.",
     introHtml: `
       <p>Most of the tools here use compound-growth math, but they answer different planning questions. The <a href="/compound-interest-calculator/">Compound Interest Calculator</a> separates your deposits from the growth on them. The <a href="/investment-calculator/">Investment Calculator</a> also adjusts the result for inflation, while the <a href="/sip-calculator/">SIP Calculator</a> handles monthly systematic investment plans and optional annual step-ups.</p>
       <p>The remaining tools answer planning questions: <a href="/future-value-calculator/">future value</a> ("what will this be worth?"), <a href="/present-value-calculator/">present value</a> ("what is a future amount worth today?"), and <a href="/roi-calculator/">ROI</a> ("what did this investment actually return, annualized?"). Every calculator states its compounding assumptions explicitly and shows the year-by-year table behind the headline number.</p>`,
@@ -124,7 +124,7 @@ export const categories = [
     tagline: "Build a workable budget and compare ways to repay debt.",
     metaTitle: "Personal Finance Calculators — Budgeting & Debt Payoff",
     metaDescription:
-      "Personal finance calculators: build a 50/30/20 budget from your income, and plan multi-debt payoff with snowball vs avalanche comparison, timelines and interest totals.",
+      "Build a budget with an editable 50/30/20 split. Compare debt snowball and avalanche strategies by payoff date and total interest.",
     introHtml: `
       <p>These two tools cover income allocation and multi-debt repayment. The <a href="/budget-calculator/">Budget Calculator</a> uses the 50/30/20 rule as an editable starting point, not a required split. The <a href="/debt-payoff-calculator/">Debt Payoff Calculator</a> uses each balance, rate and minimum payment to compare snowball and avalanche repayment month by month.</p>
       <h2>Where to start</h2>

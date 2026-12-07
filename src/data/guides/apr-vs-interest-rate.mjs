@@ -3,7 +3,7 @@ export default {
   title: "APR vs Interest Rate: What's the Difference?",
   metaTitle: "APR vs Interest Rate — What the Difference Costs You",
   metaDescription:
-    "The interest rate sets your payment; APR can reflect qualifying fees. A worked example where the lower-rate loan is the more expensive one, computed step by step.",
+    "APR can reflect qualifying fees. Compare two loan offers in a worked example where the lower interest rate costs more.",
   description:
     "Learn what the interest rate and APR each measure, how fees create a gap between them, and when total cost is the better comparison.",
   cardDescription: "What APR includes that the interest rate doesn't, and a computed case where the lower rate loses.",

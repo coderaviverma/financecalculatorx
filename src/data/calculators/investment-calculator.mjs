@@ -5,7 +5,7 @@ export default {
   h1: "Investment Calculator",
   metaTitle: "Investment Calculator — Growth Projection with Inflation Adjustment",
   metaDescription:
-    "Project an investment's growth from an initial amount and monthly contributions — in both future currency and today's purchasing power, with a year-by-year table.",
+    "Project growth from an initial investment and monthly contributions. See each year's balance and what it would buy in today's money.",
   tagline:
     "Project an initial investment and monthly contributions, then view the result before and after an inflation adjustment.",
   cardDescription: "Growth projection with monthly contributions and inflation-adjusted results.",
